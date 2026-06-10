@@ -1,0 +1,444 @@
+Package Report
+
+-----------------------------------------------------------------------------
+Document:
+Name: BRAND GUIDELINES .ai
+Color Mode: RGB color
+Color Profile: none
+Ruler Units: pixels
+Artboard Dimensions: 720 px x 405 px
+Show Images in Outline Mode: OFF
+Highlight Substituted Fonts: OFF
+Highlight Substituted Glyphs: OFF
+Preserve Text Editability
+Simulate Colored Paper: OFF
+
+-----------------------------------------------------------------------------
+Spot Color Objects:
+
+-----------------------------------------------------------------------------
+Missing Fonts:NONE
+
+-----------------------------------------------------------------------------
+Protected Fonts that were not packaged:
+Fira Sans ExtraLight (Adobe Fonts)
+Fira Sans Medium (Adobe Fonts)
+Fira Sans Bold (Adobe Fonts)
+Fira Sans ExtraBold (Adobe Fonts)
+Fira Sans Condensed ExtraBold (Adobe Fonts)
+
+-----------------------------------------------------------------------------
+Fonts:
+Kingfink (OTF)
+Alexandria Medium (TrueType)
+
+-----------------------------------------------------------------------------
+Embedded Fonts:
+FiraSans Black
+FiraSans Bold
+FiraSans Regular
+
+-----------------------------------------------------------------------------
+Missing Links:
+NONE
+
+-----------------------------------------------------------------------------
+Linked Images:
+
+/Users/habibamohamed/Downloads/_ (91).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2820K, 736 by 1308 pixels
+Dimensions: 127.011 by 215.989 points 
+Resolution: 417.225 by 436.023 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (92).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2080K, 736 by 965 pixels
+Dimensions: 162.657 by 213.266 points 
+Resolution: 325.79 by 325.79 pixels per inch
+
+
+/Users/habibamohamed/Documents/loqta/ggg.png
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 8100K, 1920 by 1080 pixels
+Dimensions: 720 by 405 points 
+Resolution: 192 by 192 pixels per inch
+
+
+/Users/habibamohamed/Downloads/24558760464838986.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2266K, 713 by 1085 pixels
+Dimensions: 181.419 by 276.072 points 
+Resolution: 282.969 by 282.969 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (82).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1921K, 736 by 891 pixels
+Dimensions: 368.232 by 445.781 points 
+Resolution: 143.909 by 143.909 pixels per inch
+
+
+/Users/habibamohamed/Desktop/presetations/Grubhub-2025 (1).pdf
+Type: PDF
+
+/Users/habibamohamed/Downloads/_ (93).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1587K, 736 by 736 pixels
+Dimensions: 720.104 by 720.104 points 
+Resolution: 73.589 by 73.589 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (90).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1979K, 736 by 918 pixels
+Dimensions: 281.507 by 351.119 points 
+Resolution: 188.244 by 188.244 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (90).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1979K, 736 by 918 pixels
+Dimensions: 281.507 by 351.119 points 
+Resolution: 188.244 by 188.244 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (80).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2175K, 736 by 1009 pixels
+Dimensions: 204.946 by 280.965 points 
+Resolution: 258.566 by 258.566 pixels per inch
+
+
+/Users/habibamohamed/Documents/loqta/hhh.png
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 9216K, 2048 by 1152 pixels
+Dimensions: 720 by 405.872 points 
+Resolution: 204.8 by 204.36 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Instagram Reels Design Ideas for Trendy, Creative Posts — Start Crafting Your Unique Style!.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1500K, 640 by 800 pixels
+Dimensions: 187.915 by 234.893 points 
+Resolution: 245.218 by 245.218 pixels per inch
+
+
+/Users/habibamohamed/Downloads/y2k photography_.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1977K, 736 by 917 pixels
+Dimensions: 208.9 by 260.273 points 
+Resolution: 253.672 by 253.672 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (94).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1692K, 658 by 878 pixels
+Dimensions: 202.143 by 269.729 points 
+Resolution: 234.368 by 234.368 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (80).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2175K, 736 by 1009 pixels
+Dimensions: 219.485 by 300.897 points 
+Resolution: 241.438 by 241.438 pixels per inch
+
+
+/Users/habibamohamed/Downloads/this is 1win.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2375K, 735 by 1103 pixels
+Dimensions: 366.569 by 550.103 points 
+Resolution: 144.366 by 144.366 pixels per inch
+
+
+/Users/habibamohamed/Downloads/5 Street Style Trends from London Fashion Week That We'll All Be Wearing This Spring.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1800K, 640 by 960 pixels
+Dimensions: 252.059 by 378.088 points 
+Resolution: 182.815 by 182.815 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (83).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2794K, 736 by 1296 pixels
+Dimensions: 250.951 by 441.892 points 
+Resolution: 211.165 by 211.165 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (84).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2820K, 736 by 1308 pixels
+Dimensions: 160.056 by 284.448 points 
+Resolution: 331.084 by 331.084 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Men’s Outfit Inspiration 2026 – Best Casual, Wedding & Indo Western Styles.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2829K, 736 by 1312 pixels
+Dimensions: 116.48 by 207.638 points 
+Resolution: 454.945 by 454.945 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Men’s Outfit Inspiration 2026 – Best Casual, Wedding & Indo Western Styles.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2829K, 736 by 1312 pixels
+Dimensions: 169.281 by 301.762 points 
+Resolution: 313.041 by 313.041 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Instagram Reels Design Ideas for Trendy, Creative Posts — Start Crafting Your Unique Style!.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1500K, 640 by 800 pixels
+Dimensions: 101.397 by 126.746 points 
+Resolution: 454.453 by 454.453 pixels per inch
+
+
+/Users/habibamohamed/Downloads/24488391720858383.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2820K, 736 by 1308 pixels
+Dimensions: 130.67 by 232.224 points 
+Resolution: 405.54 by 405.54 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (90).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1979K, 736 by 918 pixels
+Dimensions: 168.375 by 210.011 points 
+Resolution: 314.726 by 314.726 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (91).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2820K, 736 by 1308 pixels
+Dimensions: 133.002 by 236.367 points 
+Resolution: 398.43 by 398.43 pixels per inch
+
+
+/Users/habibamohamed/Downloads/WOMEN.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2003K, 675 by 1013 pixels
+Dimensions: 174.023 by 261.164 points 
+Resolution: 279.273 by 279.273 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Polka Dot Shirt Jacket -Dressed in Lala Original.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2380K, 736 by 1104 pixels
+Dimensions: 397.368 by 596.052 points 
+Resolution: 133.357 by 133.357 pixels per inch
+
+
+/Users/habibamohamed/Downloads/MAISON SPECIAL Checked Shirring Bustier_ (RED(), FREE)  _ ELLE SHOP.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2380K, 736 by 1104 pixels
+Dimensions: 219.329 by 328.994 points 
+Resolution: 241.61 by 241.61 pixels per inch
+
+
+/Users/habibamohamed/Downloads/this is 1win.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2375K, 735 by 1103 pixels
+Dimensions: 366.569 by 550.103 points 
+Resolution: 144.366 by 144.366 pixels per inch
+
+
+/Users/habibamohamed/Downloads/We Went to Miami and Cast Spring's Hottest Fashion Shoot.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2380K, 736 by 1104 pixels
+Dimensions: 364.69 by 571.503 points 
+Resolution: 145.307 by 139.086 pixels per inch
+
+
+/Users/habibamohamed/Documents/loqta/mm.png
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 8100K, 1920 by 1080 pixels
+Dimensions: 267.032 by 150.206 points 
+Resolution: 517.691 by 517.691 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Instagram (23).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1983K, 736 by 920 pixels
+Dimensions: 190.748 by 238.435 points 
+Resolution: 277.811 by 277.811 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Chicken Tinga - kiyafries recipes Chicken Tinga kiyafries.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2380K, 736 by 1104 pixels
+Dimensions: 71.518 by 107.277 points 
+Resolution: 740.957 by 740.957 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (86).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1587K, 736 by 736 pixels
+Dimensions: 189.931 by 189.931 points 
+Resolution: 279.007 by 279.007 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (87).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1964K, 736 by 911 pixels
+Dimensions: 185.659 by 229.804 points 
+Resolution: 285.426 by 285.426 pixels per inch
+
+
+/Users/habibamohamed/Downloads/10 de los restaurantes que visitamos este febrero 2024 en la CDMX (debemos confesar que nos enamoramos de su comida).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2378K, 736 by 1103 pixels
+Dimensions: 144.214 by 216.126 points 
+Resolution: 367.453 by 367.453 pixels per inch
+
+
+/Users/habibamohamed/Documents/loqta/j.png
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 9216K, 2048 by 1152 pixels
+Dimensions: 720 by 405 points 
+Resolution: 204.8 by 204.8 pixels per inch
+
+
+/Users/habibamohamed/Documents/loqta/Grubhub card navy blue recolor.png
+Type: Transparent RGB
+Bits per Pixel: 32
+Channels: 4
+Size: 9216K, 2048 by 1152 pixels
+Dimensions: 720 by 405 points 
+Resolution: 204.8 by 204.8 pixels per inch
+
+
+/Users/habibamohamed/Downloads/HOME.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2380K, 736 by 1104 pixels
+Dimensions: 75.667 by 113.501 points 
+Resolution: 700.329 by 700.329 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Por cual burger te vas_.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1983K, 736 by 920 pixels
+Dimensions: 204.793 by 255.991 points 
+Resolution: 258.759 by 258.759 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (78).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2115K, 736 by 981 pixels
+Dimensions: 218.138 by 290.753 points 
+Resolution: 242.928 by 242.928 pixels per inch
+
+
+/Users/habibamohamed/Downloads/Instagram Reels Design Ideas for Trendy, Creative Posts — Start Crafting Your Unique Style!.jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 1500K, 640 by 800 pixels
+Dimensions: 211.504 by 264.38 points 
+Resolution: 217.868 by 217.868 pixels per inch
+
+
+/Users/habibamohamed/Downloads/13088655163156904 (1).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2115K, 736 by 981 pixels
+Dimensions: 198.065 by 263.996 points 
+Resolution: 267.549 by 267.549 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (81).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2380K, 736 by 1104 pixels
+Dimensions: 215.434 by 310.348 points 
+Resolution: 245.978 by 256.125 pixels per inch
+
+
+/Users/habibamohamed/Downloads/_ (85).jpeg
+Type: RGB
+Bits per Pixel: 24
+Channels: 3
+Size: 2803K, 720 by 1329 pixels
+Dimensions: 221.346 by 408.567 points 
+Resolution: 234.204 by 234.204 pixels per inch
